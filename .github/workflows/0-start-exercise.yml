@@ -33,6 +33,8 @@ jobs:
       ISSUE_REPOSITORY: ${{ github.repository }}
 
     steps:
+      - name : runssss
+        run: echo needs.start_exercise.outputs.issue-number
       - name: Checkout
         uses: actions/checkout@v6
 
